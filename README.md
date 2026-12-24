@@ -1,4 +1,4 @@
-# trtt-nextjs-web-application-framework
+# TRTT Next.js Web Application Framework
 
 ## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
 
